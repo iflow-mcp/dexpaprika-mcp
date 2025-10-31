@@ -1,5 +1,5 @@
 {
-  "name": "dexpaprika-mcp",
+  "name": "@iflow-mcp/dexpaprika-mcp",
   "version": "1.2.0",
   "description": "A Model Context Protocol server for DexPaprika cryptocurrency data with network-specific pool queries",
   "main": "dist/index.js",
